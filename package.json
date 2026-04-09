@@ -1,8 +1,8 @@
 {
-  "name": "cdt-cv",
+  "name": "ducky-storefront",
   "private": true,
   "version": "0.0.1",
-  "description": "Stencil App Starter",
+  "description": "Ducky Peanut Butter Storefront",
   "scripts": {
     "build": "stencil build",
     "start": "stencil build --dev --watch --serve",

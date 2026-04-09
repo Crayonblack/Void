@@ -1,5 +1,5 @@
 {
-  "name": "cdt-cs-loader",
+  "name": "ducky-loader",
   "private": true,
   "typings": "./index.d.ts",
   "module": "./index.js",

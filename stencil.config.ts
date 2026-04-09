@@ -8,7 +8,7 @@ setPluginConfigurationDefaults({
 });
 
 export const config: Config = {
-  namespace: 'cdt-cs',
+  namespace: 'ducky',
   outputTargets: [
     {
       type: 'dist',
@@ -20,7 +20,7 @@ export const config: Config = {
     {
       type: 'www',
       serviceWorker: null, // disable service workers
-      baseUrl: 'https://www.crayonblack.co.za',
+      baseUrl: 'https://ducky.co.za',
       dir: 'docs'
     },
   ],
