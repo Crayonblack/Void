@@ -8,6 +8,14 @@ import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
 export namespace Components {
     interface AppRoot {
     }
+    interface DuckyFooter {
+    }
+    interface DuckyHeader {
+    }
+    interface DuckyHero {
+    }
+    interface DuckyProducts {
+    }
 }
 declare global {
     interface HTMLAppRootElement extends Components.AppRoot, HTMLStencilElement {
@@ -16,15 +24,55 @@ declare global {
         prototype: HTMLAppRootElement;
         new (): HTMLAppRootElement;
     };
+    interface HTMLDuckyFooterElement extends Components.DuckyFooter, HTMLStencilElement {
+    }
+    var HTMLDuckyFooterElement: {
+        prototype: HTMLDuckyFooterElement;
+        new (): HTMLDuckyFooterElement;
+    };
+    interface HTMLDuckyHeaderElement extends Components.DuckyHeader, HTMLStencilElement {
+    }
+    var HTMLDuckyHeaderElement: {
+        prototype: HTMLDuckyHeaderElement;
+        new (): HTMLDuckyHeaderElement;
+    };
+    interface HTMLDuckyHeroElement extends Components.DuckyHero, HTMLStencilElement {
+    }
+    var HTMLDuckyHeroElement: {
+        prototype: HTMLDuckyHeroElement;
+        new (): HTMLDuckyHeroElement;
+    };
+    interface HTMLDuckyProductsElement extends Components.DuckyProducts, HTMLStencilElement {
+    }
+    var HTMLDuckyProductsElement: {
+        prototype: HTMLDuckyProductsElement;
+        new (): HTMLDuckyProductsElement;
+    };
     interface HTMLElementTagNameMap {
         "app-root": HTMLAppRootElement;
+        "ducky-footer": HTMLDuckyFooterElement;
+        "ducky-header": HTMLDuckyHeaderElement;
+        "ducky-hero": HTMLDuckyHeroElement;
+        "ducky-products": HTMLDuckyProductsElement;
     }
 }
 declare namespace LocalJSX {
     interface AppRoot {
     }
+    interface DuckyFooter {
+    }
+    interface DuckyHeader {
+    }
+    interface DuckyHero {
+    }
+    interface DuckyProducts {
+    }
     interface IntrinsicElements {
         "app-root": AppRoot;
+        "ducky-footer": DuckyFooter;
+        "ducky-header": DuckyHeader;
+        "ducky-hero": DuckyHero;
+        "ducky-products": DuckyProducts;
     }
 }
 export { LocalJSX as JSX };
@@ -32,6 +80,10 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "app-root": LocalJSX.AppRoot & JSXBase.HTMLAttributes<HTMLAppRootElement>;
+            "ducky-footer": LocalJSX.DuckyFooter & JSXBase.HTMLAttributes<HTMLDuckyFooterElement>;
+            "ducky-header": LocalJSX.DuckyHeader & JSXBase.HTMLAttributes<HTMLDuckyHeaderElement>;
+            "ducky-hero": LocalJSX.DuckyHero & JSXBase.HTMLAttributes<HTMLDuckyHeroElement>;
+            "ducky-products": LocalJSX.DuckyProducts & JSXBase.HTMLAttributes<HTMLDuckyProductsElement>;
         }
     }
 }

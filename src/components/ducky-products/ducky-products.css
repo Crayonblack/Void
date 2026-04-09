@@ -1,0 +1,8 @@
+:host {
+  display: block;
+}
+.text-brown-900 { color: #3d2b1f; }
+.text-brown-800 { color: #5c4033; }
+.bg-orange-50 { background-color: #fffaf0; }
+.text-yellow-600 { color: #ca8a04; }
+.border-orange-100 { border-color: #ffedd5; }
